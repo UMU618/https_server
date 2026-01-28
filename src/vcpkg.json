@@ -1,0 +1,9 @@
+{
+  "dependencies": [
+    "boost-beast",
+    {
+      "name": "libressl",
+      "default-features": false
+    }
+  ]
+}

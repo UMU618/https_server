@@ -1,0 +1,8 @@
+# VS
+.vs/
+*.aps
+*.vcxproj.user
+
+# Project
+bin/
+vcpkg_installed/

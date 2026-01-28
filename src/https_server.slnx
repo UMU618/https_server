@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="https_server/https_server.vcxproj" Id="da9089dc-7dab-414b-9e57-5b0107053dcc" />
+</Solution>
